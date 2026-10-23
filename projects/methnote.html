@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MethNote: A Prototype Biosensor for Methane Detection Using Engineered Pichia pastoris — Rishi Rajendra Gandhi</title>
+  <meta name="description" content="MethNote: A Prototype Biosensor for Methane Detection Using Engineered Pichia pastoris">
+  <meta name="theme-color" content="#050a18">
+  <meta property="og:title" content="MethNote: A Prototype Biosensor for Methane Detection Using Engineered Pichia pastoris — Rishi Rajendra Gandhi">
+  <meta property="og:description" content="MethNote: A Prototype Biosensor for Methane Detection Using Engineered Pichia pastoris">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='7' fill='%234cc9f0'/%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23ffd166' stroke-width='1.5' stroke-dasharray='2 3'/%3E%3Ccircle cx='16' cy='3' r='2.5' fill='%23ff5d8f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../assets/cosmos.css">
+  <script src="../assets/cosmos.js" defer></script>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true">
+  <circle cx="17" cy="17" r="15.5" fill="none" stroke="rgba(146,164,255,.4)" stroke-dasharray="2 3"/>
+  <circle cx="17" cy="17" r="7" fill="url(#bm)"/>
+  <g class="orbit-dot"><circle cx="17" cy="1.5" r="2.6" fill="#ffd166"/></g>
+  <defs><radialGradient id="bm" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#4cc9f0"/><stop offset="1" stop-color="#9b72ff"/></radialGradient></defs>
+</svg><span class="brand-text">Rishi R. Gandhi</span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../Project.html" class="active" aria-current="page">Projects</a></li>
+      <li><a href="../Publication.html">Publications</a></li>
+      <li><a href="../presentation.html">Presentations</a></li>
+      <li><a href="../Workshops-Courses.html">Workshops &amp; Courses</a></li>
+      <li><a href="../skills.html">Skills</a></li>
+      <li><a href="../Blog.html">Blog</a></li>
+    </ul>
+    <a class="nav-cv" href="../Rishi_Rajendra_Gandhi__CV.pdf" download><i class="fas fa-download"></i> CV</a>
+  </div>
+</nav>
+<main id="main">
+<header class="article-hero"><div class="wrap">
+  <a class="back" href="../Project.html"><i class="fas fa-arrow-left"></i> All projects</a>
+  <p class="kicker reveal">Mission log</p>
+  <h1 class="reveal grad-text">MethNote: A Prototype Biosensor for Methane Detection Using Engineered Pichia pastoris</h1>
+  <div class="article-meta reveal"><span class="chip">Completed</span><span class="chip"><i class="far fa-calendar"></i> Feb 2018- Nov 2018</span><span class="chip"><i class="fas fa-location-dot"></i> IISER, Bhopal, India</span><span class="chip"><i class="far fa-clock"></i> 5 min read</span></div>
+</div></header>
+<div class="wrap article-layout">
+  <aside class="toc" aria-label="On this page"><span class="meta-label">On this page</span><ol></ol></aside>
+  <div>
+    <article class="prose">
+<h2>Key takeaway</h2>
+<p class="lead-callout">Team MethNote from IISER Bhopal developed an innovative methane biosensor by expressing soluble methane monooxygenase (sMMO) from Methylococcus capsulatus in Pichia pastoris, linking methane detection to fluorescent reporter gene expression for environmental monitoring applications.</p>
+<h2>Abstract</h2>
+<p>Environmental monitoring of methane is critical for safety, industrial applications, and climate change mitigation. Methane presents significant hazards as a flammable, toxic greenhouse gas with a global warming potential 25 times greater than CO₂. Current detection methods face limitations in cost, portability, and environmental friendliness. This report presents MethNote, a prototype biosensor developed by the IISER Bhopal iGEM team in 2018, which employs genetically engineered Pichia pastoris expressing soluble methane monooxygenase (sMMO) from the methanotrophic bacterium Methylococcus capsulatus. The system links methane uptake to reporter gene expression under methanol-inducible AOX promoter control, creating a robust, field-applicable detection platform with potential applications in environmental monitoring, industrial safety, and biofuel production.</p>
+<h2>Introduction</h2>
+<p>Methane represents a critical environmental and safety challenge in modern industrial contexts. The gas's high flammability and toxicity create substantial occupational hazards in biogas plants, sewage treatment facilities, and industrial methane distribution systems. The United States oil and gas industry alone releases an estimated 13 million metric tons of methane annually, highlighting the scale of leakage problems across infrastructure spanning over 2 million miles of pipelines.</p>
+<p>Traditional methane detection systems face significant limitations including high costs, maintenance requirements, limited portability, and environmental concerns. The necessity for robust, eco-friendly, cost-effective detection methods drives innovation toward biological sensing approaches.</p>
+<p>Methanotrophic bacteria naturally metabolize methane through methane monooxygenase (MMO) enzymes, which catalyze the oxidation of methane to methanol. This biological pathway provides the foundation for biosensor development.</p>
+<p>Pichia pastoris serves as an ideal chassis organism for methane biosensor applications due to its well-established genetic tools, robust growth characteristics, and native methanol metabolism pathways. By introducing bacterial sMMO systems into P. pastoris, methane can be detected through coupled reporter systems.</p>
+<figure class="reveal"><img src="../images/projects/methnote/process.png" alt="MethNote: A Prototype Biosensor for Methane Detection Using Engineered Pichia pastoris" loading="lazy" data-zoom data-caption=""></figure>
+<h2>Materials and Methods</h2>
+<h3>Genetic Engineering Approach</h3>
+<p>• The MethNote project utilized six subunits of soluble methane monooxygenase (sMMO) from Methylococcus capsulatus: sMMO B, C, D, X, Y, and Z<br/>
+  • These components were cloned into expression vectors under the control of methanol-inducible AOX promoters<br/>
+  • Two parallel strategies were employed: SOEing PCR for gene fusion and viral 2A peptide sequences for polycistronic expression<br/>
+  • The iLOV fluorescent protein was selected as the reporter due to its oxygen-independent fluorescence and rapid maturation<br/>
+  • Antibiotic resistance markers (Zeocin and Hygromycin) facilitated selection of transformed P. pastoris strains</p>
+<h3>Experimental Validation</h3>
+<p>• Antibiotic sensitivity assays confirmed minimum inhibitory concentrations for selection<br/>
+  • PCR amplification verified successful cloning of sMMO gene components<br/>
+  • SOEing PCR demonstrated successful fusion of target sequences<br/>
+  • Transformation protocols were optimized for P. pastoris competent cell preparation<br/>
+  • Preliminary methane exposure tests assessed reporter activation in engineered strains</p>
+<h2>Results and Discussion</h2>
+<h3>Metabolic Modeling and Pathway Analysis</h3>
+<p>Comprehensive metabolic modeling validated the theoretical functionality of the methane sensing pathway, incorporating:</p>
+<p>• Transcription and translation kinetics for sMMO genes<br/>
+  • Michaelis-Menten enzyme kinetics for methane conversion<br/>
+  • NADH cofactor requirements and regeneration<br/>
+  • Methanol-induced iLOV expression<br/>
+  • Protein degradation and cellular methanol consumption</p>
+<h3>Mechanistic Insights</h3>
+<p>The sMMO enzyme system requires coordinated expression of six subunits forming a functional complex capable of methane hydroxylation. The hydroxylase component (MMOH) containing α₂β₂γ₂ architecture provides the catalytic site, while reductase (MMOR) and regulatory proteins (MMOB) facilitate electron transfer and substrate binding.</p>
+<p>Successful methane conversion generates methanol, which induces AOX promoter-driven reporter gene expression in P. pastoris. This coupling mechanism provides quantitative methane detection through fluorescence measurement, with sensitivity potentially enhanced through reporter optimization and signal amplification strategies.</p>
+<p>MethNote presents significant potential for real-time methane monitoring in various contexts including industrial facilities, landfills, agricultural sites, and natural gas infrastructure. The biosensor's biological nature offers advantages in environmental compatibility and reduced electronic complexity compared to conventional sensors.</p>
+<h2>Applications and Future Directions</h2>
+<h3>Environmental Monitoring Applications</h3>
+<p>Beyond detection applications, engineered P. pastoris strains could serve dual purposes in methane sequestration and methanol biofuel production. Controlled deployment in strategic locations could contribute to greenhouse gas reduction while generating valuable chemical feedstocks.</p>
+<h3>Optimization Strategies</h3>
+<p>Future development directions include eliminating antibiotic resistance markers through Cre-LoxP recombination systems, optimizing sMMO subunit expression ratios, enhancing reporter sensitivity, and developing colorimetric detection alternatives for field applications.</p>
+<h3>Commercialization Potential</h3>
+<p>The project's development under IISER Bhopal's Innovation and Incubation Cell suggests potential startup opportunities. Commercial applications could span environmental consulting, industrial safety monitoring, and research instrumentation markets.</p>
+<h2>Conclusions</h2>
+<p>The MethNote project successfully demonstrated proof-of-concept for biological methane detection using engineered Pichia pastoris expressing bacterial sMMO systems. 
+
+<p> Key achievements include:</p>
+<p>1. Successful genetic engineering of P. pastoris with functional sMMO expression constructs using both SOEing PCR and viral 2A peptide strategies.</p>
+<p>2. Innovative reporter coupling linking methane detection to fluorescent protein expression through methanol-inducible promoter systems.</p>
+<p>3. Comprehensive system modeling validating theoretical pathway functionality and providing quantitative predictions for sensor performance.</p>
+<p>4. Practical implementation strategies addressing antibiotic resistance, protein expression optimization, and field deployment considerations.</p>
+<p>5. Broad application potential spanning environmental monitoring, industrial safety, climate change mitigation, and biofuel production sectors.</p>
+<p>The project represents a significant advancement in biological methane sensing technology, offering an environmentally friendly, cost-effective alternative to conventional detection methods. Future work must focus on empirical sensor performance characterization, sensitivity optimization, and field testing under realistic operating conditions. The foundation established by Team MethNote provides a solid platform for advancing biological methane detection technology toward commercial viability.</p>
+<h3><p>References</p></h3>
+<ol>
+<li>Wahlen M. The global methane cycle. Annual Review of Earth and Planetary Sciences. 1993;21(1):407-426.</li>
+<li>Boucher O, Friedlingstein P, Collins B, Shine KP. The indirect global warming potential and global temperature change potential due to methane oxidation. Environmental Research Letters. 2009;4:044007.</li>
+<li>Stainthorpe AC, Lees V, Salmond GP, Dalton H, Murrell JC. The methane monooxygenase gene cluster of Methylococcus capsulatus (Bath). Gene. 1990;91(1):27-34.</li>
+<li>Merkx M, Kopp DA, Sazinsky MH, Blazyk JL, Müller J, Lippard SJ. Dioxygen activation and methane hydroxylation by soluble methane monooxygenase: a tale of two irons and three proteins. Angewandte Chemie International Edition. 2001;40(15):2782-2807.</li>
+<li>Schwartz J, Plumer B. The Natural Gas Industry Has a Leak Problem. The New York Times. 2018 June 21.</li>
+<li>Environmental Protection Agency. Inventory of US greenhouse gas emissions and sinks: 1990-2016. EPA 430-R-18-003. Washington DC: EPA; 2018.</li>
+<li>Chepkemoi J. Top 20 Countries By Length Of Pipeline. World Atlas. 2017 April 25.</li>
+<li>Poma N, Vivaldi F, Bonini A, Salvo P, Di Francesco F. Biosensing systems for the detection and quantification of methane: a review. Biosensors. 2023;13(7):751.</li>
+</ol></p>
+    </article>
+    <nav class="article-nav" aria-label="More"><a class="card" href="../projects/tardigrades.html"><span class="meta-label">← Previous</span><b>Isolation and characterization of novel tardigrades around the central region of India</b></a><a class="card" href="../projects/protein-aggregation.html"><span class="meta-label">Next →</span><b>Studying underlying factors affecting protein aggregation</b></a></nav>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-name">Rishi Rajendra Gandhi</div>
+        <p>PhD Student in the Microbial Ecology Laboratory at CSIR–National Institute of Oceanography, Goa. Dedicated to understanding and protecting marine ecosystems — and asking what they reveal about life beyond Earth.</p>
+        <div class="socials"><a class="icon-btn" href="https://github.com/mysteriousLUCA" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a><a class="icon-btn" href="https://www.linkedin.com/in/gandhirishi/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a><a class="icon-btn" href="https://www.researchgate.net/profile/Rishi-Gandhi-2" target="_blank" rel="noopener" aria-label="ResearchGate"><i class="fab fa-researchgate"></i></a><a class="icon-btn" href="https://orcid.org/0000-0001-6173-9237" target="_blank" rel="noopener" aria-label="ORCID"><i class="fab fa-orcid"></i></a></div>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul><li><a href="../Project.html">Projects</a></li><li><a href="../Publication.html">Publications</a></li><li><a href="../presentation.html">Presentations</a></li><li><a href="../Workshops-Courses.html">Workshops &amp; Courses</a></li><li><a href="../skills.html">Skills</a></li><li><a href="../Blog.html">Blog</a></li></ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a href="mailto:gandhirishi.rg@yahoo.com">gandhirishi.rg@yahoo.com</a></p>
+        <button class="mini-btn" data-copy="gandhirishi.rg@yahoo.com" data-copy-msg="Email copied"><i class="far fa-copy"></i> Copy email</button>
+        <h3>Research Areas</h3>
+        <ul><li class="muted">Microbiology</li><li class="muted">Biostatistics</li><li class="muted">Bioinformatics</li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-current-year>2026</span> Rishi Rajendra Gandhi. All rights reserved.</span>
+      <span class="visitors" title="Visits since launch"><i class="fas fa-user-astronaut" aria-hidden="true"></i><b data-visitors>&hellip;</b> visitors<span class="dot" aria-hidden="true"></span></span>
+      <span>psst — catch the tardigrade</span>
+    </div>
+  </div>
+  <button class="tardigrade" aria-label="A tardigrade — click for a fact"><svg viewBox="0 0 120 70" aria-hidden="true">
+  <g fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round">
+    <path class="leg" d="M28 44 v14 m-3 0 h6"/>
+    <path class="leg" d="M48 47 v13 m-3 0 h6"/>
+    <path class="leg" d="M68 47 v13 m-3 0 h6"/>
+    <path class="leg" d="M88 44 v14 m-3 0 h6"/>
+  </g>
+  <path d="M14 38 C14 20 34 14 58 14 C84 14 104 20 106 34 C108 46 96 50 60 50 C28 50 14 50 14 38 Z" fill="rgba(76,201,240,.15)" stroke="#4cc9f0" stroke-width="2"/>
+  <path d="M36 17 v31 M56 14 v36 M76 15 v34" stroke="rgba(76,201,240,.4)" stroke-width="1.5"/>
+  <circle cx="99" cy="29" r="2.2" fill="#4cc9f0"/>
+  <path d="M106 34 q6 1 7 5" fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round"/>
+</svg></button>
+  <div class="tardi-fact" role="status" data-facts='[&quot;&lt;b&gt;Space survivors.&lt;/b&gt; In 2007, tardigrades spent 10 days exposed to open space on ESA&#x27;s FOTON-M3 mission (the TARDIS experiment) \u2014 and many survived.&quot;, &quot;&lt;b&gt;Tun state.&lt;/b&gt; When their habitat dries out, tardigrades curl into a dehydrated &#x27;tun&#x27; and slow their metabolism almost to zero \u2014 a strategy called anhydrobiosis.&quot;, &quot;&lt;b&gt;Radiation-hardy.&lt;/b&gt; Some tardigrade species tolerate several thousand gray of radiation \u2014 roughly a thousand times a dose lethal to humans.&quot;, &quot;&lt;b&gt;Field note.&lt;/b&gt; In 2018 Rishi went tardigrade hunting in the ponds, mosses and lichens around Bhopal with a paper Foldscope microscope.&quot;]'></div>
+</footer>
+</body>
+</html>
