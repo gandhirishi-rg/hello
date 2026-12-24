@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaxaPeak: Software for Identifying Bacteria from Sanger Sequencing Reads — Rishi Rajendra Gandhi</title>
+  <meta name="description" content="TaxaPeak, a free app by Rishi Rajendra Gandhi for identifying bacteria from Sanger 16S rRNA reads (.ab1 files): quality trimming, BLAST against NCBI’s 16S type strains on your own computer, careful species and genus names, and trees.">
+  <meta property="og:title" content="TaxaPeak: Software for Identifying Bacteria from Sanger Sequencing Reads — Rishi Rajendra Gandhi">
+  <meta property="og:description" content="TaxaPeak, a free app by Rishi Rajendra Gandhi for identifying bacteria from Sanger 16S rRNA reads (.ab1 files): quality trimming, BLAST against NCBI’s 16S type strains on your own computer, careful species and genus names, and trees.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gandhirishi-rg.github.io/hello/projects/taxapeak.html">
+  <meta property="og:site_name" content="Rishi Rajendra Gandhi">
+  <meta property="og:image" content="https://gandhirishi-rg.github.io/hello/images/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rishi Rajendra Gandhi, astrobiologist and marine microbiologist">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://gandhirishi-rg.github.io/hello/projects/taxapeak.html">
+  <script src="../assets/master.js"></script>
+  <link rel="stylesheet" href="../assets/cosmos.css">
+</head>
+<body>
+<site-header><a href="../index.html">Home</a></site-header>
+<main id="main">
+<header class="article-hero"><div class="wrap">
+  <a class="back" href="../Project.html"><i class="fas fa-arrow-left"></i> All projects</a>
+  <p class="kicker reveal">Mission log</p>
+  <h1 class="reveal grad-text">TaxaPeak: Software for Identifying Bacteria from Sanger Sequencing Reads</h1>
+  <div class="article-meta reveal"><span class="chip chip--bio"><span class="pulse-dot"></span>Version 0.4.3 out now</span><span class="chip"><i class="far fa-calendar"></i> Released 18 Dec 2026</span><span class="chip"><i class="fas fa-location-dot"></i> CSIR–NIO, Goa, India</span><span class="chip"><i class="far fa-clock"></i> 4 min read</span></div>
+</div></header>
+<div class="wrap article-layout">
+  <aside class="toc" aria-label="On this page"><span class="meta-label">On this page</span><ol></ol></aside>
+  <div>
+    <article class="prose">
+<h2>Key takeaway</h2>
+<p class="lead-callout">TaxaPeak is a free app that takes a whole folder of Sanger 16S rRNA reads (.ab1 files) and returns named, documented results. It trims and joins the reads, runs BLAST against NCBI’s 16S type-strain database on your own computer, and names each sample carefully: a species only when the data support it, otherwise the genus, with the competing species listed.</p>
+<div class="pub-actions"><a class="mini-btn" href="https://doi.org/10.5281/zenodo.25382240" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download v0.4.3 (Zenodo)</a><a class="mini-btn" href="https://github.com/gandhirishi-rg/TaxaPeak" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source on GitHub</a><button class="mini-btn" data-copy="Gandhi, R. R., &amp; Khandeparker, R. (2026). TaxaPeak: Software for Identifying Bacteria from Sanger Sequencing Reads (Version 0.4.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25382240" data-copy-msg="Citation copied"><i class="fas fa-quote-right"></i> Cite</button><a class="mini-btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7539684797032505347/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> Announcement</a></div>
+<figure><img src="../images/projects/taxapeak.svg" width="640" height="360" alt="The TaxaPeak logo beside a stylised Sanger trace with its four dyes, quality bars and two cut points" data-zoom data-caption="TaxaPeak: from chromatogram peaks to the name of your bacterium"><figcaption>The TaxaPeak logo, and a read the way the app shows it: the four dyes, the quality of each base, and the cut points (dashed) that trim the messy start and the tired end.</figcaption></figure>
+<h2>Why I built it</h2>
+<p>If you have ever sat with a folder of .ab1 files, trimming each read by hand, pasting sequences into NCBI BLAST and waiting in the queue, you know the problem. Every search on NCBI’s website joins a public queue shared by labs all over the world, and at busy times a run can take hours. TaxaPeak takes the entire folder at once, works on your own computer, and writes down every choice it makes.</p>
+<h2>What it does</h2>
+<ul>
+<li><strong>Pairs the reads.</strong> It reads your .ab1 files and pairs each forward read with its reverse read from the file names, reading all the names of a folder together, or you pair them yourself. In its tests it read all 355 file names, written in 37 different ways, correctly.</li>
+<li><strong>Trims by quality.</strong> It cuts the poor ends of every read and shows each chromatogram with the cut points, so you can judge the settings on the peaks themselves.</li>
+<li><strong>Joins forward and reverse reads</strong> into one sequence.</li>
+<li><strong>Runs BLAST on your computer.</strong> BLAST+ searches NCBI’s 16S type-strain database locally, in seconds instead of waiting in NCBI’s queue.</li>
+<li><strong>Names each sample carefully.</strong> A species only when the data support it (by default at least 99% identity and a 0.8% lead over the next species), otherwise the genus, with the competing species listed.</li>
+<li><strong>Builds trees.</strong> Neighbour-joining, UPGMA and maximum-likelihood trees of up to 300 sequences, saved as SVG, PDF, PNG or TIFF at up to 1200 dpi, and as Newick files for MEGA, FigTree or iTOL.</li>
+<li><strong>Writes it all up.</strong> An Excel report, FASTA files, PDFs and a methods paragraph with references.</li>
+</ul>
+<h2>It teaches while it works</h2>
+<p>Every setting has a safe range with a stop sign, and every step comes with a short lesson, so TaxaPeak suits students who are new to Sanger data. A few of the stop signs:</p>
+<ul>
+<li><strong>Trimming quality:</strong> Q20 recommended, safe from Q15 to Q25. Below Q15 hidden errors rise fast.</li>
+<li><strong>Minimum length:</strong> 800 bp recommended, safe from 500 to 800 bp. 500 bp is the published minimum for identification by 16S.</li>
+<li><strong>Species threshold:</strong> 99% recommended, safe from 98.7 to 99.5%. Below 98.7%, different species are often this similar.</li>
+<li><strong>Lead over the next species:</strong> 0.8% recommended, safe from 0.5 to 1.0%. Species within 0.5% of each other cannot be told apart by 16S.</li>
+</ul>
+<h2>Your data stay with you</h2>
+<p>TaxaPeak runs on your own Windows computer and opens in your web browser. Your .ab1 files are only read, never changed. With BLAST on your computer, which is the default, no sequence leaves it: only the accession numbers of the hits are looked up at NCBI to get their names.</p>
+<h2>Get TaxaPeak</h2>
+<ol>
+<li>Download TaxaPeak 0.4.3 from <a href="https://doi.org/10.5281/zenodo.25382240" target="_blank" rel="noopener">Zenodo</a> (a 0.4 MB .7z archive) or from <a href="https://github.com/gandhirishi-rg/TaxaPeak" target="_blank" rel="noopener">GitHub</a>, and unpack it, for example to D:\TaxaPeak.</li>
+<li>Double-click <strong>Setup_TaxaPeak.bat</strong>. It needs the internet once and takes 10 to 20 minutes: it finds R 4.1 or newer (and installs R only if there is none), adds the R packages it needs, fetches BLAST+ and NCBI’s 16S database, and puts a TaxaPeak shortcut on your Desktop.</li>
+<li>Double-click the <strong>TaxaPeak</strong> shortcut. Your browser opens; follow the steps on the left.</li>
+</ol>
+<p>There is no installer for macOS or Linux yet; the README on GitHub explains how to start TaxaPeak with R there. This is version 0.4.3, so please start with a test run on a few samples, and tell me how it works on your data. Suggestions, bug reports and feedback are welcome at <a href="mailto:gandhirishi.rg@gmail.com?subject=TaxaPeak">gandhirishi.rg@gmail.com</a>.</p>
+<h2>Limits</h2>
+<ul>
+<li>TaxaPeak is made for bacterial 16S reads sequenced from both ends. Other genes work only with NCBI’s nt database, and the naming thresholds are 16S thresholds.</li>
+<li>16S cannot separate some close species, for example <em>Bacillus cereus</em>, <em>B. anthracis</em> and <em>B. thuringiensis</em>. TaxaPeak then reports the genus and lists the competitors: that is the method’s limit, not an error.</li>
+<li>It does one run at a time, and it is not meant for clinical diagnosis.</li>
+</ul>
+<h2>How to cite</h2>
+<p>Gandhi, R. R., &amp; Khandeparker, R. (2026). <em>TaxaPeak: Software for Identifying Bacteria from Sanger Sequencing Reads</em> (Version 0.4.3) [Computer software]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25382240" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25382240</a></p>
+<div class="pub-actions"><button class="mini-btn" data-copy="Gandhi, R. R., &amp; Khandeparker, R. (2026). TaxaPeak: Software for Identifying Bacteria from Sanger Sequencing Reads (Version 0.4.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25382240" data-copy-msg="Citation copied"><i class="fas fa-quote-right"></i> Copy citation</button><button class="mini-btn" data-copy="10.5281/zenodo.25382240" data-copy-msg="DOI copied"><i class="far fa-copy"></i> DOI</button><button class="mini-btn" data-copy="@software{gandhi2026taxapeak,
+  author    = {Gandhi, Rishi Rajendra and Khandeparker, Rakhee},
+  title     = {{TaxaPeak: Software for Identifying Bacteria from Sanger Sequencing Reads}},
+  version   = {0.4.3},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25382240},
+  url       = {https://doi.org/10.5281/zenodo.25382240}
+}" data-copy-msg="BibTeX copied" data-bib><i class="fas fa-code"></i> BibTeX</button></div>
+<h2>Credits and licence</h2>
+<p>TaxaPeak was developed at CSIR–National Institute of Oceanography, Dona Paula, Goa, by Rishi Rajendra Gandhi with Dr. Rakhee Khandeparker. It is built with R and Shiny and runs NCBI’s BLAST+, which keep their own licences.</p>
+<p>TaxaPeak is free to use and to share for non-commercial work, under the Creative Commons <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">Attribution-NonCommercial-NoDerivatives 4.0</a> licence (CC BY-NC-ND 4.0). For commercial use, or to share a changed version, please ask the authors first.</p>
+    </article>
+    <nav class="article-nav" aria-label="More"><span></span><a class="card" href="../projects/enzymes.html"><span class="meta-label">Next →</span><b>Acido-tolerant thermophilic lignocellulolytic enzymes from marine microbes</b></a></nav>
+  </div>
+</div>
+</main>
+
+<site-footer></site-footer>
+</body>
+</html>
