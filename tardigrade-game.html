@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tun or Run: the tardigrade game — Rishi Rajendra Gandhi</title>
+  <meta name="description" content="A one-minute game: curl your water bear into a tun to survive drought, deep freeze, radiation and the vacuum of space, then uncurl to eat moss.">
+  <meta property="og:title" content="Tun or Run: the tardigrade game — Rishi Rajendra Gandhi">
+  <meta property="og:description" content="A one-minute game: curl your water bear into a tun to survive drought, deep freeze, radiation and the vacuum of space, then uncurl to eat moss.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gandhirishi-rg.github.io/hello/tardigrade-game.html">
+  <meta property="og:site_name" content="Rishi Rajendra Gandhi">
+  <meta property="og:image" content="https://gandhirishi-rg.github.io/hello/images/og/tardigrade-game.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tun or Run: a one-minute tardigrade game">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://gandhirishi-rg.github.io/hello/tardigrade-game.html">
+  <script src="assets/master.js"></script>
+  <link rel="stylesheet" href="assets/cosmos.css">
+  <script src="assets/game.js" defer></script>
+</head>
+<body class="game-page">
+<site-header><a href="index.html">Home</a></site-header>
+<main id="main">
+<header class="article-hero"><div class="wrap">
+  <a class="back" href="projects/tardigrades.html"><i class="fas fa-arrow-left"></i> Tardigrade project</a>
+  <p class="kicker reveal">Play · one-minute game</p>
+  <h1 class="reveal grad-text">Tun or Run</h1>
+  <p class="lede reveal">Danger rolls in from the right: drought, deep freeze, radiation and the vacuum of space. Curl your water bear into a tun to ride it out, then uncurl to walk on and eat moss.</p>
+</div></header>
+<section class="game-wrap">
+  <div class="wrap">
+    <div class="card game-card reveal">
+      <div class="game-hud">
+        <span>Score <b data-g="score">0</b></span>
+        <span>Time <b data-g="time">60</b></span>
+        <span>Lives <b class="g-lives" data-g="lives">♥♥♥</b></span>
+        <span>Best <b data-g="best">0</b></span>
+        <span class="g-state" data-g="state">ACTIVE</span>
+      </div>
+      <div class="game-stage">
+        <canvas tabindex="0" role="img" aria-label="Tun or Run: a tardigrade walks over moss while hazards roll in from the right. Hold Space, or press and hold, to curl it into a tun."></canvas>
+        <div class="game-screen" data-screen="start">
+          <h2>Tun or Run</h2>
+          <p>Hold <kbd>Space</kbd>, or press and hold, to curl into a tun when a hazard reaches your water bear. Let go to walk and eat moss. Curl up just in time for a perfect tun.</p>
+          <div class="hero-actions"><button type="button" class="btn btn--primary" data-g-start><i class="fas fa-play"></i> Start</button></div>
+        </div>
+        <div class="game-screen" data-screen="pause" hidden>
+          <h2>Paused</h2>
+          <div class="hero-actions"><button type="button" class="btn btn--primary" data-g-resume><i class="fas fa-play"></i> Resume</button></div>
+        </div>
+        <div class="game-screen" data-screen="over" hidden>
+          <p class="g-big" data-o="score">0</p>
+          <h2 data-o="line">Time’s up</h2>
+          <p data-o="stats"></p>
+          <p class="g-fact" data-o="fact"></p>
+          <div class="hero-actions"><button type="button" class="btn btn--primary" data-g-start><i class="fas fa-rotate-right"></i> Play again</button><button type="button" class="btn" data-g-share><i class="fas fa-share-nodes"></i> Share score</button></div>
+        </div>
+      </div>
+      <button type="button" class="game-hold">Hold here to curl into a tun</button>
+      <p class="game-keys"><kbd>Space</kbd> or <kbd>↓</kbd> curl up · <kbd>P</kbd> pause · on a phone, hold the button under the game</p>
+    </div>
+    <div class="game-science">
+      <article class="card c-terra reveal"><div class="card-body"><span class="next-ico"><i class="fas fa-sun" aria-hidden="true"></i></span><h3>Drought</h3><p>When their habitat dries out, many tardigrades pull in their legs, expel most of their body water and fold into a tun. Metabolism slows to nearly nothing: anhydrobiosis.</p></div></article>
+      <article class="card c-teal reveal"><div class="card-body"><span class="next-ico"><i class="fas fa-snowflake" aria-hidden="true"></i></span><h3>Deep freeze</h3><p>In laboratory studies, different species have tolerated temperatures close to absolute zero.</p></div></article>
+      <article class="card c-plum reveal"><div class="card-body"><span class="next-ico"><i class="fas fa-radiation" aria-hidden="true"></i></span><h3>Radiation</h3><p>Some survive doses roughly a thousand times higher than what would kill a human. One species makes Dsup, a protein that shields its DNA.</p></div></article>
+      <article class="card c-marigold reveal"><div class="card-body"><span class="next-ico"><i class="fas fa-satellite" aria-hidden="true"></i></span><h3>Space vacuum</h3><p>In 2007, dried tardigrades spent about ten days in open space on ESA’s FOTON-M3 mission. Many rehydrated and walked away.</p></div></article>
+    </div>
+    <p class="game-keys reveal">Tardigrades are not immortal, and they do not “live” in space: their superpower is patience in a dried state. Read more in <a href="Blog/tardigrade%204.html">the tardigrade blog post</a>, or see <a href="projects/tardigrades.html">Rishi’s own tardigrade hunt with a paper microscope</a>.</p>
+  </div>
+</section>
+</main>
+<site-footer></site-footer>
+</body>
+</html>
